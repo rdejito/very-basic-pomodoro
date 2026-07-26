@@ -1,0 +1,39 @@
+{
+	"name": "bsc-pomodoro",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"format": "biome format --write .",
+		"lint": "biome lint --write .",
+		"check": "biome check .",
+		"check:fix": "biome check --write .",
+		"knip": "knip",
+		"prepare": "husky"
+	},
+	"dependencies": {
+		"@babel/runtime": "^8.0.0",
+		"howler": "^2.2.4",
+		"husky": "^9.1.7",
+		"react": "^19.2.7",
+		"react-circular-progressbar": "^2.2.0",
+		"react-dom": "^19.2.7",
+		"react-slider": "^2.0.6",
+		"react-sounds": "^1.0.30"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.5",
+		"@types/node": "^26.1.1",
+		"@types/react": "^19.2.17",
+		"@types/react-dom": "^19.2.3",
+		"@vitejs/plugin-react": "^6.0.3",
+		"eslint": "^10.8.0",
+		"globals": "^17.7.0",
+		"knip": "^6.29.0",
+		"typescript": "^7.0.2",
+		"vite": "^8.1.1"
+	}
+}
